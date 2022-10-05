@@ -1,5 +1,3 @@
-# Synthdefs
-
 # `add_synthdef/2`
 
 ```erlang
