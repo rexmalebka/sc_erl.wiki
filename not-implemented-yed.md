@@ -1,4 +1,4 @@
-# Server Functions not implemented yet
+# Server functions not implemented yet
 
 - cmd_notify = 1,
 - cmd_status = 2,
@@ -69,3 +69,29 @@
  -   cmd_n_order = 62,
 
  -   cmd_p_new = 63,
+
+# Some random ideas
+
+use this notation to create synthdef binary
+
+
+```erlang
+	synthdef:new("playbuf", #{freq=400},
+		     fun(
+		       #{ugens:=
+			 #{
+			   'SinOsc':=SinOsc
+			  },
+			 ops:=
+			 #{
+			   'Sum':=Sum
+			  }
+			})->
+				     A = SinOsc(freq,0.5,01),
+				     B = SinOSc(freq2, 0,0),
+
+				     C = Sum([A,B])
+				     Out(0, C)
+		     end
+		    ).
+```
