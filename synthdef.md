@@ -13,10 +13,11 @@ loads a synthdef from a file with extension `.scsyndef` or loads a bunch of synt
 # `synthdef:load/1`
 
 ```erlang
-synthdef:load(SynthdefPath) -> ok | {ok,timeout}  
+synthdef:load(SynthdefPath) -> synthdef:load(OSC, SynthdefPath)
 ```
 ## **Types**
 
+- `OSC` = `pid()` default pid for `localhost:57110` connection
 - `SynthdefPath` = `list() | binary()` file path, directory path or binary data
 
 the same as `synthdef:load/2`, using `localhost:57110` as pid.
@@ -39,11 +40,10 @@ removes a loaded synthdef if exists.
 # `synthdef:remove/1`
 
 ```erlang
-synthdef:remove(SynthdefName) -> ok
+synthdef:remove(SynthdefName) -> synthdef:remove(OSC, SynthdefName)
 ```
 ## **Types**
-
+- `OSC` = `pid()` default pid for `localhost:57110` connection
 - `SynthdefName` = `list()`
 
-the same as `synthdef:remove/2`, using `localhost:57110` as pid.
 
