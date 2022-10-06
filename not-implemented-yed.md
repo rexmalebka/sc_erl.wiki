@@ -15,7 +15,6 @@
 - cmd_n_after = 19,
 
 
-- cmd_g_new = 21,
 - cmd_g_head = 22,
 - cmd_g_tail = 23,
 - cmd_g_freeAll = 24,
