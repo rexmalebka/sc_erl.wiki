@@ -1,7 +1,7 @@
-# `add_synthdef/2`
+# `synthdef:load/2`
 
 ```erlang
-add_synthdef(OSC, SynthdefPath) -> ok | {ok,timeout}  
+synthdef:load(OSC, SynthdefPath) -> ok | {ok,timeout}  
 ```
 ## **Types**
 
@@ -10,12 +10,23 @@ add_synthdef(OSC, SynthdefPath) -> ok | {ok,timeout}
 
 loads a synthdef from a file with extension `.scsyndef` or loads a bunch of synthdef from a directory, it's also possible to use binary data directly.
 
----
-
-# `remove_synthdef/2`
+# `synthdef:load/1`
 
 ```erlang
-remove_synthdef(OSC, SynthdefName) -> ok
+synthdef:load(SynthdefPath) -> ok | {ok,timeout}  
+```
+## **Types**
+
+- `SynthdefPath` = `list() | binary()` file path, directory path or binary data
+
+the same as `synthdef:load/2`, using `localhost:57110` as pid.
+
+---
+
+# `synthdef:remove/2`
+
+```erlang
+synthdef:remove(OSC, SynthdefName) -> ok
 ```
 ## **Types**
 
@@ -24,4 +35,15 @@ remove_synthdef(OSC, SynthdefName) -> ok
 
 removes a loaded synthdef if exists.
 
+
+# `synthdef:remove/1`
+
+```erlang
+synthdef:remove(SynthdefName) -> ok
+```
+## **Types**
+
+- `SynthdefName` = `list()`
+
+the same as `synthdef:remove/2`, using `localhost:57110` as pid.
 
