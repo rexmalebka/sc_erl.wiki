@@ -22,7 +22,7 @@ if 0 or less is specify in total frames, the whole buffer is read.
 # `buffer:load/4`
 
 ```erlang
-add_buffer(Path, BufferId, StartFrame, TotalFrames) -> add_buffer(OSC, Path, BufferId, StartFrame, TotalFrames) 
+buffer:load(Path, BufferId, StartFrame, TotalFrames) -> buffer:load(OSC, Path, BufferId, StartFrame, TotalFrames) 
 ```
 
 ## **Types**
@@ -38,7 +38,7 @@ add_buffer(Path, BufferId, StartFrame, TotalFrames) -> add_buffer(OSC, Path, Buf
 # `buffer:load/3`
 
 ```erlang
-add_buffer(OSC, Path, BufferId) -> add_buffer(OSC, Path, BufferId, 0, 0) 
+buffer:load(OSC, Path, BufferId) -> buffer:load(OSC, Path, BufferId, 0, 0) 
 ```
 
 ## **Types**
@@ -51,7 +51,7 @@ add_buffer(OSC, Path, BufferId) -> add_buffer(OSC, Path, BufferId, 0, 0)
 # `buffer:load/2`
 
 ```erlang
-add_buffer(Path, BufferId) -> add_buffer(OSC, Path, BufferId, 0, 0) 
+buffer:load(Path, BufferId) -> buffer:load(OSC, Path, BufferId, 0, 0) 
 ```
 
 ## **Types**
