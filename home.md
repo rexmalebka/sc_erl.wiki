@@ -1,8 +1,4 @@
-# reference
-
-This module was created using [SC Server Command Reference ](https://doc.sccode.org/Reference/Server-Command-Reference.html).
-
-## Installation
+# Installation
 
 Just inject the dependency into your deps 
  
@@ -17,3 +13,6 @@ Just inject the dependency into your deps
 	}
        ]}.
 ```
+# references
+
+This module was created using [SC Server Command Reference ](https://doc.sccode.org/Reference/Server-Command-Reference.html).
